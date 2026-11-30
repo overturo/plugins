@@ -1,0 +1,12 @@
+{
+  "name": "overturo",
+  "owner": {"name": "Overturo", "email": "directory@overturo.com"},
+  "metadata": {"description": "The Overturo plugin: the connector to the host your Overturo account lives on, and the skills that use it."},
+  "plugins": [
+    {
+      "name": "overturo",
+      "source": "./",
+      "description": "Check whether you can contact these people, get an approval with a record, pull the evidence a reviewer asks for, answer a data rights request, see what an agent may do — with your own sign-in."
+    }
+  ]
+}
