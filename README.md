@@ -16,11 +16,12 @@ The skills bring records and say where each came from; none of them says what th
 
 ## Install
 
-In Claude Code:
+An Overturo account lives on one host, and each host has its own Claude plugin, which connects to that host only. In Claude Code, install the plugin for the host your account lives on:
 
-```
-/plugin install overturo --marketplace overturo/plugins
-```
+- overturo.com (United States): `/plugin install overturo --marketplace overturo/plugins`
+- overturo.co.uk (United Kingdom): `/plugin install overturo-uk --marketplace overturo/plugins`
+- overturo.eu (European Union): `/plugin install overturo-eu --marketplace overturo/plugins`
+- overturo.ch (Switzerland): `/plugin install overturo-ch --marketplace overturo/plugins`
 
 In Gemini CLI, install the extension from https://github.com/overturo/gemini-cli-extension.
 
@@ -32,7 +33,7 @@ agy plugin install https://github.com/overturo/plugins
 
 ## What this plugin does
 
-It contains nine skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of the host your Overturo account lives on — overturo.com (United States), overturo.co.uk (United Kingdom), overturo.eu (European Union) or overturo.ch (Switzerland). An account lives on one host. In Claude you choose the host when you install the plugin; the Gemini CLI extension and the Antigravity plugin, built from the same files, point at the United States host, and GEMINI.md says how to point the extension at yours.
+It contains nine skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com (United States); `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk (United Kingdom), overturo.eu (European Union) and overturo.ch (Switzerland). The Gemini CLI extension and the Antigravity plugin, built from the same files, point at the United States host, and GEMINI.md says how to point the extension at yours.
 
 ## Sign-in and permissions
 
@@ -53,6 +54,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.1.1. Issues and pull requests
+> development repository at version 1.2.0. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).

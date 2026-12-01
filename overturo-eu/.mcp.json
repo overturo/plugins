@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "overturo": {
+      "type": "http",
+      "url": "https://overturo.eu/mcp/v1/agent"
+    }
+  }
+}

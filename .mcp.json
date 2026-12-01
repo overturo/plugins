@@ -2,7 +2,7 @@
   "mcpServers": {
     "overturo": {
       "type": "http",
-      "url": "${user_config.gateway_url}"
+      "url": "https://overturo.com/mcp/v1/agent"
     }
   }
 }
