@@ -24,9 +24,15 @@ In Claude Code:
 
 In Gemini CLI, install the extension from https://github.com/overturo/gemini-cli-extension.
 
+In Antigravity:
+
+```
+agy plugin install https://github.com/overturo/plugins
+```
+
 ## What this plugin does
 
-It contains nine skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of the host your Overturo account lives on — overturo.com (United States), overturo.co.uk (United Kingdom), overturo.eu (European Union) or overturo.ch (Switzerland). An account lives on one host. In Claude you choose the host when you install the plugin; the Gemini CLI extension, built from the same files, points at the United States host, and GEMINI.md says how to point it at yours.
+It contains nine skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of the host your Overturo account lives on — overturo.com (United States), overturo.co.uk (United Kingdom), overturo.eu (European Union) or overturo.ch (Switzerland). An account lives on one host. In Claude you choose the host when you install the plugin; the Gemini CLI extension and the Antigravity plugin, built from the same files, point at the United States host, and GEMINI.md says how to point the extension at yours.
 
 ## Sign-in and permissions
 
@@ -47,6 +53,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.0.1. Issues and pull requests
+> development repository at version 1.1.0. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).
