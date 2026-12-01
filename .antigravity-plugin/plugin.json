@@ -3,7 +3,7 @@
   "name": "overturo",
   "displayName": "Overturo",
   "description": "Check whether you can contact these people, get an approval with a record, pull the evidence a reviewer asks for, answer a data rights request, see what an agent may do — with your own sign-in.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "logo": "overturo-mark.png",
   "suggestedPrompts": [
     "Check whether I'm allowed to contact these people",

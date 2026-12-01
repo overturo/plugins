@@ -14,7 +14,7 @@ The person is about to do something on an organisation's behalf that cannot be u
 ## What to do
 
 1. Describe the action in one sentence a reviewer can decide on.
-2. Call `request_approval` with the application, the action and the approvers (named members, or the account's administrators). A request that names only the person asks for their own confirmation.
+2. Call `request_approval` with the application, the action and the approvers. Name the people the person asks for, by the email they use on the account or their member id. Ask "admins", every administrator of the account, only when the person asks for the administrators. A request that names only the person asks for their own confirmation; on an account where no one else can decide, the refusal names their member id.
 3. Wait for the decision with `wait_for_decision`, or read it later with `get_decision`. The person's own pending decisions are listed by `list_pending_decisions`.
 4. If the request is no longer needed and the person decides so, `cancel_approval_request` ends it. It cannot be reopened, and it runs at once unless the account asks for a confirmation: ask the person before calling it.
 5. Act only once the decision says approved, and keep the decision id with the record of the action.
