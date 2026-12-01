@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "overturo",
-      "source": "./",
+      "source": "./overturo",
       "description": "Check whether you can contact these people, get an approval with a record, pull the evidence a reviewer asks for, answer a data rights request, see what an agent may do — with your own sign-in."
     },
     {
