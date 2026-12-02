@@ -6,11 +6,11 @@ Overturo is the trust conductor: it records the decisions between people, organi
 - **Request an approval before an irreversible action** — the approval, the wait for the decision, and the record it leaves.
 - **Look up and verify a record** — a consent record or a signed receipt, verified against Overturo's published keys by whoever holds it; and your own consents and data rights requests.
 - **Review an agent's authority** — what an agent may do, its bounds, and where it was refused.
-- **Prepare compliance evidence** — where your data lives, the evidence package, the audit anchor, the processing record.
+- **Prepare compliance evidence** — your data's legal home, the evidence package, the audit anchor, the processing record.
 - **Integrate Overturo** — the applications you administer, their flows and what each flow discloses.
 - **Answer a data rights request** — the requests your organisation received, the records behind each one by name, and the answer, which waits for your decision.
 - **Check a privacy policy against the live flows** — each difference stated as a fact, citing the flow and the version it comes from.
-- **Fill an impact assessment from a flow** — what the flow collects, on what basis, for how long and where, each fact cited.
+- **Fill an impact assessment from a flow** — what the flow collects, on what basis, for how long and under whose rules, each fact cited.
 
 The skills bring records and say where each came from; none of them says what the law requires. That stays with you and the guidance you use.
 
@@ -54,6 +54,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.2.1. Issues and pull requests
+> development repository at version 1.2.2. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).
